@@ -14,14 +14,14 @@
 <p align="center">
 <a href="https://github.com/Mahiron-hq/2048/releases/latest"><img src="https://img.shields.io/github/v/release/Mahiron-hq/2048?style=flat-square" alt="Release"></a>
 <a href="https://github.com/Mahiron-hq/2048/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Mahiron-hq/2048/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square" alt="License"></a>
-<a href="#install"><img src="https://img.shields.io/badge/platform-Android%208.0%2B-555?style=flat-square" alt="Platform"></a>
-<a href="https://godotengine.org/"><img src="https://img.shields.io/badge/Godot-4.7-blue?style=flat-square" alt="Godot"></a>
+<a href="LICENSE"><img src="assets/badges/license.svg" alt="License"></a>
+<a href="#install"><img src="assets/badges/platform.svg" alt="Platform"></a>
+<a href="https://godotengine.org/"><img src="assets/badges/godot.svg" alt="Godot"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Mahiron-hq/2048/releases/latest"><img src="https://img.shields.io/badge/Download-latest-blue?style=for-the-badge" alt="Download"></a>
-<a href="https://www.rustore.ru/catalog/app/com.mahiron.merge2048"><img src="https://img.shields.io/badge/RuStore-2048%20Merge-blue?style=for-the-badge" alt="RuStore"></a>
+<a href="https://github.com/Mahiron-hq/2048/releases/latest"><img src="assets/badges/download.svg" alt="Download"></a>
+<a href="https://www.rustore.ru/catalog/app/com.mahiron.merge2048"><img src="assets/badges/rustore.svg" alt="RuStore"></a>
 </p>
 
 <p align="center">
